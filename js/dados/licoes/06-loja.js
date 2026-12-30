@@ -1,0 +1,33 @@
+LESSONS.push({id:"loja",title:{pt:"Lojas e compras",ru:"В магазине"},
+ vocab:[
+  {id:"loja",pt:"Loja",ru:"Магази'н",em:"🏪",vis:1},
+  {id:"dinh",pt:"Dinheiro",ru:"Де'ньги",em:"💵",vis:1},
+  {id:"cart",pt:"Cartão",ru:"Ка'рта",em:"💳",vis:1},
+  {id:"preco",pt:"Preço",ru:"Цена'",em:"🏷️"},
+  {id:"barato",pt:"Barato",ru:"Дёшево",em:"🪙"},
+  {id:"caro",pt:"Caro",ru:"До'рого",em:"💎"},
+  {id:"tam",pt:"Tamanho",ru:"Разме'р",em:"📏",vis:1},
+  {id:"sacola",pt:"Sacola",ru:"Паке'т",em:"🛍️",vis:1}],
+ phrases:[
+  {id:"p1",pt:"Quanto custa isso?",ru:"Ско'лько э'то сто'ит?"},
+  {id:"p2",pt:"Posso pagar com cartão?",ru:"Мо'жно плати'ть ка'ртой?"},
+  {id:"p3",pt:"É muito caro.",ru:"Э'то о'чень до'рого."},
+  {id:"p4",pt:"Tem um tamanho maior?",ru:"Есть разме'р побо'льше?"},
+  {id:"p5",pt:"Eu só estou olhando.",ru:"Я про'сто смотрю'."},
+  {id:"p6",pt:"Eu vou levar.",ru:"Я возьму' э'то."},
+  {id:"p7",pt:"Uma sacola, por favor.",ru:"Паке'т, пожа'луйста."}],
+ dlg:{title:{pt:"Na loja",ru:"В магазине"},lines:[
+  {w:"npc",pt:"Posso ajudar?",ru:"Вам помо'чь?"},
+  {w:"you",pt:"Não, obrigado, só estou olhando.",ru:"Нет, спаси'бо, я про'сто смотрю'."},
+  {w:"you",pt:"Quanto custa isso?",ru:"Ско'лько э'то сто'ит?"},
+  {w:"npc",pt:"Cinquenta.",ru:"Пятьдеся'т."},
+  {w:"you",pt:"Posso pagar com cartão?",ru:"Мо'жно плати'ть ка'ртой?"},
+  {w:"npc",pt:"Pode, sim.",ru:"Да, мо'жно."},
+  {w:"you",pt:"Eu vou levar.",ru:"Я возьму' э'то."}]},
+ gram:{
+  ru:{title:"Мо'жно + verbo: pedir permissão",
+   text:["Мо'жно + infinitivo significa “é possível / posso / pode?”. Não há sujeito nem verbo “ser”: Мо'жно плати'ть ка'ртой?","É a forma mais útil para pedir qualquer coisa em lojas e lugares públicos."],
+   ex:[["Мо'жно войти'?","Posso entrar?"],["Мо'жно плати'ть ка'ртой?","Posso pagar com cartão?"],["Мо'жно посмотре'ть?","Posso ver?"]]},
+  pt:{title:"Posso + глагол",
+   text:["Русское «можно» + инфинитив по-португальски — Posso + инфинитив, когда вы спрашиваете о себе: Posso pagar com cartão?","Ответ «да, можно» — Pode, sim."],
+   ex:[["Posso entrar?","Можно войти?"],["Posso pagar com cartão?","Можно заплатить картой?"],["Posso ver?","Можно посмотреть?"]]}}});

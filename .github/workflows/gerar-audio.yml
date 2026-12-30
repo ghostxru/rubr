@@ -1,0 +1,27 @@
+name: Gerar audio
+on:
+  workflow_dispatch:
+  push:
+    paths: ['js/dados/**', audio.py]
+permissions:
+  contents: write
+  pages: write
+jobs:
+  audio:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install edge-tts
+      - run: python audio.py
+      - run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add audio
+          git diff --cached --quiet || (git commit -m "Atualiza audios" && git push)
+      # commits feitos pelo Actions não republicam o Pages sozinhos
+      - run: gh api -X POST repos/${{ github.repository }}/pages/builds || true
+        env:
+          GH_TOKEN: ${{ github.token }}

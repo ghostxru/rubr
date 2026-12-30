@@ -1,0 +1,32 @@
+LESSONS.push({id:"rest",title:{pt:"No restaurante",ru:"В ресторане"},
+ vocab:[
+  {id:"menu",pt:"Cardápio",ru:"Меню'",em:"📋",vis:1},
+  {id:"agua",pt:"Água",ru:"Вода'",em:"💧",vis:1},
+  {id:"cafe",pt:"Café",ru:"Ко'фе",em:"☕",vis:1},
+  {id:"suco",pt:"Suco",ru:"Сок",em:"🧃",vis:1},
+  {id:"carne",pt:"Carne",ru:"Мя'со",em:"🥩",vis:1},
+  {id:"frango",pt:"Frango",ru:"Ку'рица",em:"🍗",vis:1},
+  {id:"arroz",pt:"Arroz",ru:"Рис",em:"🍚",vis:1},
+  {id:"conta",pt:"Conta",ru:"Счёт",em:"🧾",vis:1}],
+ phrases:[
+  {id:"p1",pt:"Uma mesa para duas pessoas, por favor.",ru:"Сто'лик на двои'х, пожа'луйста."},
+  {id:"p2",pt:"O cardápio, por favor.",ru:"Меню', пожа'луйста."},
+  {id:"p3",pt:"Eu queria um café.",ru:"Я хочу' ко'фе."},
+  {id:"p4",pt:"O que você recomenda?",ru:"Что вы рекоменду'ете?"},
+  {id:"p5",pt:"Sem carne, por favor.",ru:"Без мя'са, пожа'луйста."},
+  {id:"p6",pt:"A conta, por favor.",ru:"Счёт, пожа'луйста."},
+  {id:"p7",pt:"Está muito gostoso!",ru:"О'чень вку'сно!"}],
+ dlg:{title:{pt:"Pedindo uma mesa e a conta",ru:"Заказываем столик и счёт"},lines:[
+  {w:"npc",pt:"Boa noite! Quantos são?",ru:"До'брый ве'чер! Ско'лько вас?"},
+  {w:"you",pt:"Somos dois.",ru:"Нас дво'е."},
+  {w:"npc",pt:"Aqui está o cardápio.",ru:"Вот меню'."},
+  {w:"you",pt:"Eu queria um café, por favor.",ru:"Я хочу' ко'фе, пожа'луйста."},
+  {w:"npc",pt:"Mais alguma coisa?",ru:"Что'-нибудь ещё?"},
+  {w:"you",pt:"Não, a conta, por favor.",ru:"Нет, счёт, пожа'луйста."}]},
+ gram:{
+  ru:{title:"Pedir com Я хочу' + palavra",
+   text:["Para pedir algo, diga Я хочу' (“eu quero”) e depois o que deseja: Я хочу' ко'фе.","Quase todas as palavras mudam de final depois de хочу' (por exemplo, вода' vira во'ду). Isso vem depois, nos casos. Por enquanto, aprenda as frases prontas e use palavras que não mudam, como ко'фе e меню'."],
+   ex:[["Я хочу' ко'фе.","Eu quero um café."],["Меню', пожа'луйста.","O cardápio, por favor."],["Счёт, пожа'луйста.","A conta, por favor."]]},
+  pt:{title:"Eu quero или eu queria?",
+   text:["«Eu quero» звучит прямолинейно. В кафе и ресторане вежливее сказать Eu queria… («я бы хотел»): Eu queria um café.","В конце всегда добавляйте por favor."],
+   ex:[["Eu queria um café.","Я бы хотел кофе."],["Eu queria a conta, por favor.","Я бы хотел счёт, пожалуйста."],["O cardápio, por favor.","Меню, пожалуйста."]]}}});

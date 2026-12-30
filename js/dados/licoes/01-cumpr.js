@@ -1,0 +1,33 @@
+LESSONS.push({id:"cumpr",title:{pt:"Cumprimentos e cortesia",ru:"Приветствия и вежливость"},
+ vocab:[
+  {id:"ola",pt:"Olá",ru:"Здра'вствуйте",em:"👋"},
+  {id:"sim",pt:"Sim",ru:"Да",em:"✅"},
+  {id:"nao",pt:"Não",ru:"Нет",em:"❌"},
+  {id:"favor",pt:"Por favor",ru:"Пожа'луйста",em:"🙏"},
+  {id:"obrig",pt:"Obrigado",ru:"Спаси'бо",em:"😊"},
+  {id:"desc",pt:"Desculpe",ru:"Извини'те",em:"🙇"},
+  {id:"tchau",pt:"Tchau",ru:"Пока'",em:"🚪"},
+  {id:"bom",pt:"Bom, bem",ru:"Хорошо'",em:"👍"}],
+ phrases:[
+  {id:"p1",pt:"Bom dia!",ru:"До'брое у'тро!"},
+  {id:"p2",pt:"Boa tarde!",ru:"До'брый день!"},
+  {id:"p3",pt:"Boa noite!",ru:"До'брый ве'чер!"},
+  {id:"p4",pt:"Oi!",ru:"Приве'т!"},
+  {id:"p5",pt:"Tudo bem?",ru:"Как дела'?"},
+  {id:"p6",pt:"Tudo bem, obrigado.",ru:"Хорошо', спаси'бо."},
+  {id:"p7",pt:"Prazer em conhecer.",ru:"О'чень прия'тно."},
+  {id:"p8",pt:"Até logo!",ru:"До свида'ния!"}],
+ dlg:{title:{pt:"Encontro de manhã",ru:"Утренняя встреча"},lines:[
+  {w:"npc",pt:"Bom dia!",ru:"До'брое у'тро!"},
+  {w:"you",pt:"Bom dia! Tudo bem?",ru:"До'брое у'тро! Как дела'?"},
+  {w:"npc",pt:"Tudo bem, obrigada. E você?",ru:"Хорошо', спаси'бо. А у вас?"},
+  {w:"you",pt:"Tudo bem também. Prazer em conhecer.",ru:"То'же хорошо'. О'чень прия'тно."},
+  {w:"npc",pt:"Igualmente!",ru:"Взаи'мно!"},
+  {w:"you",pt:"Até logo!",ru:"До свида'ния!"}]},
+ gram:{
+  ru:{title:"Ты ou вы? Tratamento informal e formal",
+   text:["Em russo existem dois “vocês”: ты (para um amigo ou uma criança) e вы (para um desconhecido, alguém mais velho ou várias pessoas).","Com desconhecidos, use sempre вы: Здра'вствуйте! Com amigos, Приве'т! combina com ты."],
+   ex:[["Приве'т!","Oi! (informal)"],["Здра'вствуйте!","Olá! (formal, ou para várias pessoas)"],["Как дела'?","Tudo bem? (informal)"]]},
+  pt:{title:"Obrigado или obrigada?",
+   text:["Слово «спасибо» в португальском зависит от пола говорящего: мужчина говорит obrigado, женщина — obrigada.","В ответ на благодарность говорят De nada (дословно «не за что»). А просьба «пожалуйста» — это por favor."],
+   ex:[["Obrigado.","Спасибо (говорит мужчина)"],["Obrigada.","Спасибо (говорит женщина)"],["De nada.","Не за что"]]}}});

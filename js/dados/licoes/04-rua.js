@@ -1,0 +1,32 @@
+LESSONS.push({id:"rua",title:{pt:"Pedir informação na rua",ru:"Спросить дорогу на улице"},
+ vocab:[
+  {id:"ban",pt:"Banheiro",ru:"Туале'т",em:"🚻",vis:1},
+  {id:"farm",pt:"Farmácia",ru:"Апте'ка",em:"💊",vis:1},
+  {id:"metro",pt:"Metrô",ru:"Метро'",em:"🚇",vis:1},
+  {id:"ponto",pt:"Ponto de ônibus",ru:"Остано'вка",em:"🚏",vis:1},
+  {id:"dir",pt:"Direita",ru:"Напра'во",em:"➡️",vis:1},
+  {id:"esq",pt:"Esquerda",ru:"Нале'во",em:"⬅️",vis:1},
+  {id:"reto",pt:"Em frente",ru:"Пря'мо",em:"⬆️",vis:1},
+  {id:"perto",pt:"Perto",ru:"Бли'зко",em:"📍"}],
+ phrases:[
+  {id:"p1",pt:"Com licença, onde fica o banheiro?",ru:"Извини'те, где туале'т?"},
+  {id:"p2",pt:"Onde fica a farmácia?",ru:"Где апте'ка?"},
+  {id:"p3",pt:"Fica longe?",ru:"Э'то далеко'?"},
+  {id:"p4",pt:"Vire à direita.",ru:"Поверни'те напра'во."},
+  {id:"p5",pt:"Siga em frente.",ru:"Иди'те пря'мо."},
+  {id:"p6",pt:"Fale mais devagar, por favor.",ru:"Говори'те ме'дленнее, пожа'луйста."},
+  {id:"p7",pt:"Eu não entendo.",ru:"Я не понима'ю."}],
+ dlg:{title:{pt:"Pedindo informação",ru:"Спрашиваем дорогу"},lines:[
+  {w:"you",pt:"Com licença! Onde fica o metrô?",ru:"Извини'те, где метро'?"},
+  {w:"npc",pt:"Siga em frente.",ru:"Иди'те пря'мо."},
+  {w:"you",pt:"É longe?",ru:"Э'то далеко'?"},
+  {w:"npc",pt:"Não, é perto.",ru:"Нет, бли'зко."},
+  {w:"you",pt:"Obrigado!",ru:"Спаси'бо!"},
+  {w:"npc",pt:"De nada.",ru:"Пожа'луйста."}]},
+ gram:{
+  ru:{title:"Где? sem verbo, e o imperativo em -те",
+   text:["Para perguntar onde fica algo, basta Где + a coisa, sem verbo: Где туале'т?","Para pedir ou orientar com educação (a alguém tratado por вы), o verbo termina em -те: Иди'те, Поверни'те, Говори'те."],
+   ex:[["Где апте'ка?","Onde fica a farmácia?"],["Иди'те пря'мо.","Siga em frente."],["Поверни'те напра'во.","Vire à direita."]]},
+  pt:{title:"Onde fica…? e à direita / à esquerda",
+   text:["Чтобы спросить, где что-то находится, говорят Onde fica…? Отвечают тоже со словом fica: Fica perto. Fica longe.","À direita и à esquerda пишутся с à: это слитые a + a. Учите эти выражения целиком."],
+   ex:[["Onde fica o metrô?","Где метро?"],["Fica à direita.","Это справа."],["Fica à esquerda.","Это слева."]]}}});
